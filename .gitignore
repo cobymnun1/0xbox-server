@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Foundry / Solidity artifacts
+out/
+cache/
+broadcast/
+
+# Secrets & environment (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Runtime state files
+treasury-state.json
+treasury-pipeline-state.json
+
+# Large vendored binaries (e.g. Akash provider-services CLI ~229MB)
+bin/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

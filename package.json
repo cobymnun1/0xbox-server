@@ -1,0 +1,42 @@
+{
+  "name": "0xbox-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "swap": "tsx src/swap/run.ts",
+    "ibc": "tsx src/swap/runIbc.ts",
+    "preflight": "tsx src/swap/preflight.ts",
+    "treasury:preflight": "tsx src/swap/treasuryPreflight.ts",
+    "treasury:deploy": "tsx src/swap/deployTreasury.ts",
+    "treasury:watch": "tsx src/swap/runTreasuryWatcher.ts",
+    "treasury:test-deposit": "tsx src/swap/treasuryDepositTest.ts",
+    "contracts:build": "PATH=\"$HOME/.foundry/bin:$PATH\" forge build",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@akashnetwork/chain-sdk": "1.0.0-alpha.34",
+    "@cosmjs/amino": "^0.39.0",
+    "@cosmjs/encoding": "^0.39.0",
+    "@cosmjs/proto-signing": "^0.39.0",
+    "@cosmjs/stargate": "^0.39.0",
+    "@hono/node-server": "^1.19.14",
+    "@skip-go/client": "^1.5.15",
+    "cosmjs-types": "^0.11.0",
+    "dotenv": "^16.5.0",
+    "hono": "^4.12.25",
+    "protobufjs": "^8.6.3",
+    "viem": "^2.52.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
